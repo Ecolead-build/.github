@@ -46,19 +46,41 @@
 
 ## 🛠️ Projects
 
-### Ecobuild — LEED 비용산출 프로그램
-> 🔒 *Private repository* · 🌐 [ecobuild.co.kr](http://ecobuild.co.kr)
+에코리드가 직접 만들어 운영하는 웹서비스입니다. 소스 코드는 비공개 저장소에서 관리합니다.
 
-건축 프로젝트 정보를 입력하면 **예상 LEED 점수·등급·추가비용·Payback**을 자동 산출하는 웹 플랫폼입니다.
-LEED **V3 / V4**, **신축(NC) / Core & Shell** 조합을 지원하고 점수표·비용표·차트를 엑셀로 내보낼 수 있습니다.
-ECOLEAD의 LEED 크레딧 산출 노하우를 제품화한 서비스입니다 *(관련 특허 등록, 2017)*.
+### ELA (Ecolead Agent) — 친환경 컨설팅 업무 도구
+> 🔒 *Private repository* · 🌐 [leedap.co.kr](https://leedap.co.kr) · 임직원 전용
+
+LEED · FED · Special Inspection 부서가 매일 하는 서류 작업과 검토를 돕는 사내 웹서비스입니다.
+AI 가 자료를 읽어 초안을 만들고, **답과 판정에는 근거(기준서의 쪽 · 원문)를 함께 보여 주며**, 확정은 담당자가 합니다.
+
+| 부서 | 하는 일 |
+|---|---|
+| 🏅 **LEED** | 프로젝트 스코어카드 관리 · 크레딧별 기준서 대조(입지 · 대중교통 · 실내 물 사용 · 전기차 충전) · 제출 자료 준비와 제출 양식 작성 보조 · 기준서 질의 |
+| 🇺🇸 **FED** | 주한미군 발주 프로젝트의 ESC Action Report · IAQ 사진 보고서 · ESC Checklist 작성 — 현장 사진 선별과 설명 붙이기 |
+| 🔍 **Special Inspection** | 기준 코드 질의(근거 인용) · 구조 도면 기반 3D 검측 위치 뷰어 · 검측 레포트 · 교육자료 작성 |
 
 <p>
-<img src="https://img.shields.io/badge/LEED-V3%20%7C%20V4-009639?style=flat-square" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
-<img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square" />
+</p>
+
+### Ecobuild — LEED 비용산출 프로그램
+> 🔒 *Private repository* · 🌐 [ecobuild.co.kr](https://ecobuild.co.kr)
+
+건축 프로젝트 정보를 입력하면 **예상 LEED 점수·등급·추가비용·Payback**을 자동 산출하는 웹 플랫폼입니다.
+LEED **v4 / v4.1 / v5**, **BD+C(신축 · Core & Shell) / ID+C / O+M** 을 지원합니다.
+ECOLEAD의 LEED 크레딧 산출 노하우를 제품화한 서비스로 *(관련 특허 등록, 2017)*, 2026년에 새 플랫폼으로 다시 만들었습니다.
+
+<p>
+<img src="https://img.shields.io/badge/LEED-v4%20%7C%20v4.1%20%7C%20v5-009639?style=flat-square" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </p>
 
 ---
@@ -101,7 +123,7 @@ ECOLEAD의 LEED 크레딧 산출 노하우를 제품화한 서비스입니다 *(
 
 | 연도 | 주요 마일스톤 |
 |---|---|
-| **2026** | 에코빌드(ecobuild.co.kr) **신규 플랫폼 전면 리뉴얼** — FastAPI · Next.js · PostgreSQL 기반 재구축 |
+| **2026** | 에코빌드(ecobuild.co.kr) **신규 플랫폼 전면 리뉴얼** — FastAPI · Next.js · PostgreSQL 기반 재구축 · 사내 업무 도구 **ELA(Ecolead Agent, leedap.co.kr)** 운영 시작 |
 | **2017** | **특허 등록** (LEED 크레딧 산출방법 및 산출 서버) |
 | **2016** | **AABC Commissioning Group Member** 인정 — 커미셔닝(Cx) 자격 취득 · 특허 기술을 제품화한 **LEED 비용산출 웹서비스 '에코빌드' 출시** |
 | **2015** | 엔지니어링협회 등록 |
